@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @R-Niagra
-- 👀 Super interested in distributed systems.
-- 🌱 Currently working on novel ways to scale blockchain systems.
-- 📫 You can reach me at r25shahi@uwaterloo.ca
+- 👀 Super interested in distributed systems and computer security.
+- 🌱 Currently working on novel ways to harness computational power with the help of agents.
+- 📫 You can reach me at r25shahi@uwaterloo.ca.
 
 <!---
 R-Niagra/R-Niagra is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
